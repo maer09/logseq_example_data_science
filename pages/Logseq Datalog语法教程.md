@@ -7,3 +7,4 @@
 - [[Chapter 4: More Queries 更多查询类型]]
 - [[Chapter 5: Predicates 谓词]]
 - [[Chapter 6: Transformation Functions]]
+- [[Chapter 7: Aggregates]]
