@@ -17,6 +17,7 @@
 	  background-color:: green
 		- {{embed [[Logseq双链笔记软件完全入门指南]]}}
 - # 以上文章没有提及的地方
+  collapsed:: true
   #创作过程
 	- DONE 少了下载安装的教程
 	  logseq.order-list-type:: number
