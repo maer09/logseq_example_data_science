@@ -1,4 +1,5 @@
 原文:: [Chapter 1: Basic Queries](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-1.md)
+title:: Chapter 1: Basic Queries 基础查询
 
 - # 基础查询
 	- 我们将使用的示例数据库主要包含（但不限于）80 年代的*电影*数据。您将找到关于电影标题、发行年份、导演、演员等信息。随着教程的深入，我们将了解更多关于数据库内容和组织方式的信息。

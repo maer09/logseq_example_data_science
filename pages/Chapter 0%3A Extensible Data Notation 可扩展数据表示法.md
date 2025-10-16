@@ -1,5 +1,6 @@
 原文:: [Chapter 0: Extensible Data Notation](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-0.md)
 DeepSeek问答:: https://chat.deepseek.com/share/9dc2txv1drgylltzy6
+title:: Chapter 0: Extensible Data Notation 可扩展数据表示法
 
 - # 可扩展数据表示法
 	- 在 Datomic 中，Datalog 查询使用[可扩展数据表示法（edn）](http://edn-format.org)编写。EDN 是一种类似于 JSON 的数据格式，但它：

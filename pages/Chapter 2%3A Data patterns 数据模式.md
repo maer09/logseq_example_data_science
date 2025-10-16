@@ -1,4 +1,5 @@
 原文:: [Chapter 2: Data patterns](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-2.md)
+title:: Chapter 2: Data patterns 数据模式
 
 - # 数据模式
 	- 在上一章中，我们学习了**数据模式**，即 `:where` 子句后面的向量，例如 `[?e :movie/title "Commando"]`。
