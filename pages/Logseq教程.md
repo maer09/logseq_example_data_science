@@ -37,4 +37,6 @@
 	  logseq.order-list-type:: number
 	- 在教学时可以通过块引用（Logseq特性功能）来引用，更好地展示。也可以贴上官方文档中的对应内容。
 	  logseq.order-list-type:: number
-	- LATER 日志的应用，日志模板
+	- LATER 日志的应用案例（情绪管理、日程安排），日志模板的设置
+	- LATER 记忆卡片的使用、记忆卡片的分类
+	- LATER 白板的使用、
