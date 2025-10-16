@@ -1,4 +1,4 @@
-- **FlashCard记忆卡片使用技巧**：
+# FlashCard记忆卡片使用技巧
 	- **给card打标签以后**，可以在全局记忆卡片或者`{{cards}}`的Block中直接输入标签的文字，从而达到获取带有该标签的卡片，起到卡片分类效果。比如，如果标签是`#rust闭包`的话，获取卡片分类的写法如下：
 		- 全局记忆卡片：在Switch To中搜索“rust闭包”
 		  logseq.order-list-type:: number
