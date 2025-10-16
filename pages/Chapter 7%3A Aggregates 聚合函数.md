@@ -1,4 +1,5 @@
 原文:: [Chapter 7: Aggregates](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-7.md)
+title:: Chapter 7: Aggregates 聚合函数
 
 - # 聚合函数
 	- 诸如 `sum`、`max` 等聚合函数在 Datomic 的 Datalog 实现中 readily available。它们在查询的 `:find` 子句中编写：
