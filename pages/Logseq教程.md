@@ -18,6 +18,7 @@
 	  id:: 68f08729-4f8f-4eeb-b022-781bc9b932a8
 		- {{embed [[Logseq双链笔记软件完全入门指南]]}}
 - # 以上文章没有提及的地方
+  collapsed:: true
   #创作过程
 	- DONE 少了下载安装的教程
 	  logseq.order-list-type:: number
@@ -35,6 +36,8 @@
 	  logseq.order-list-type:: number
 	- LATER 少了实际的案例，比如读书笔记，技能学习，项目管理这种
 	  logseq.order-list-type:: number
+		- LATER 使用Agenda插件进行项目管理
+		  logseq.order-list-type:: number
 	- DONE 少了插件演示，有关插件的无法在公开图谱中操作互动，只能截图演示
 	  logseq.order-list-type:: number
 	- DONE 少了Logseq官方论坛、插件、教程案例
@@ -45,6 +48,5 @@
 	  CLOCK: [2025-10-17 Fri 03:32:51]--[2025-10-17 Fri 03:32:51] =>  00:00:00
 	  :END:
 	- LATER 日志的应用案例（情绪管理、日程安排），日志模板的设置，模板的应用
-	- LATER
 	- DONE 记忆卡片的使用、记忆卡片的分类
 	- LATER 白板的使用、演示场景
