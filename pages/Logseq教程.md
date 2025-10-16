@@ -39,4 +39,4 @@
 	  logseq.order-list-type:: number
 	- LATER 日志的应用案例（情绪管理、日程安排），日志模板的设置
 	- LATER 记忆卡片的使用、记忆卡片的分类
-	- LATER 白板的使用、
+	- LATER 白板的使用、演示场景
