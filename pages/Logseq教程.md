@@ -11,6 +11,7 @@
 		  #+END_TIP
 		- ![image.png](../assets/storages/logseq-image-tiny/20251016/image_YH35.29o2.webp)
 	- ## [[Logseq双链笔记软件完全入门指南]]
+	  collapsed:: true
 		- {{embed [[Logseq双链笔记软件完全入门指南]]}}
 - # 以上文章没有提及的地方
   #创作过程
