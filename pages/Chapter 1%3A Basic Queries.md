@@ -10,8 +10,7 @@
 			- 事务 ID
 	- ## Datoms 示例
 		- 您可以将数据库视为一个扁平的 **datoms 集合**，形式如下：
-			- ```
-			  [<e-id>  <attribute>      <value>          <tx-id>]
+			- [<e-id>  <attribute>      <value>          <tx-id>]
 			  ...
 			  [ 167    :person/name     "James Cameron"    102  ]
 			  [ 234    :movie/title     "Die Hard"         102  ]
@@ -19,7 +18,6 @@
 			  [ 235    :movie/title     "Terminator"       102  ]
 			  [ 235    :movie/director  167                102  ]
 			  ...
-			  ```
 		- 请注意，最后两个 datom 共享相同的实体 ID，这意味着它们是关于同一部电影的事实。还要注意最后一个 datom 的值与第一个 datom 的实体 ID 相同，即 `:movie/director` 属性的值本身就是一个实体。上述集合中的所有 datom 都是在同一事务中被添加到数据库中的，因此它们共享相同的事务 ID。
 	- ## 查询结构
 		- 查询以关键字 `:find` 开头的向量表示，后跟一个或多个**模式变量**（以 `?` 开头的符号，例如 `?title`）。在 find 子句之后是 `:where` 子句，它限制查询只匹配给定的**数据模式**的 datoms。
@@ -39,3 +37,4 @@
 			  :where
 			  [?e :person/name "Ridley Scott" _]]
 			  ```
+-
