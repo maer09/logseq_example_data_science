@@ -8,4 +8,4 @@
 - [[Chapter 5: Predicates 谓词]]
 - [[Chapter 6: Transformation Functions 转换函数]]
 - [[Chapter 7: Aggregates 聚合函数]]
-- [[Chapter 8: Rules]]
+- [[Chapter 8: Rules 规则]]
