@@ -6,5 +6,5 @@
 - [[Chapter 3: Parameterized Queries 参数化查询]]
 - [[Chapter 4: More Queries 更多查询类型]]
 - [[Chapter 5: Predicates 谓词]]
-- [[Chapter 6: Transformation Functions]]
+- [[Chapter 6: Transformation Functions 转换函数]]
 - [[Chapter 7: Aggregates]]

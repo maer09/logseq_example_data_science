@@ -1,4 +1,5 @@
 原文:: [Chapter 6: Transformation Functions](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-6.md)
+title:: Chapter 6: Transformation Functions 转换函数
 
 - # 转换函数
 	- **转换函数**是纯函数（无副作用）或方法，可在查询中用于转换值并将其结果绑定到模式变量。
