@@ -18,7 +18,7 @@ DeepSeek问答:: https://chat.deepseek.com/share/9dc2txv1drgylltzy6
 			- ...以及本教程中不需要的其他一些内容
 	- ## 示例查询
 		- 以下是一个查询示例，用于查找示例数据库中的所有电影标题：
-			- ```datalog
+			- ```clojure
 			  [:find ?title
 			  :where
 			  [_ :movie/title ?title]]
