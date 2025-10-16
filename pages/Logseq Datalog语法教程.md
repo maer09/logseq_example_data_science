@@ -2,4 +2,4 @@
 
 - [[Chapter 0: Extensible Data Notation]]
 - [[Chapter 1: Basic Queries]]
--
+- [[Chapter 2: Data patterns]]
