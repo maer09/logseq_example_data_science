@@ -21,7 +21,7 @@
 	  logseq.order-list-type:: number
 	- LATER 少了界面操作（不知道怎么操作这个软件）
 	  logseq.order-list-type:: number
-	  status:: "进行中"
+	  status:: 进行中
 	- LATER 少了配图，只有文字说明并不能使人一下子就复现出来
 	  logseq.order-list-type:: number
 	- LATER 少了快捷键（效率提升和沉浸感的关键）
