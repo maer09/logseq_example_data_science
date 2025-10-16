@@ -39,8 +39,11 @@
 	  logseq.order-list-type:: number
 	- DONE 少了Logseq官方论坛、插件、教程案例
 	  logseq.order-list-type:: number
-	- 在教学时可以通过块引用（Logseq特性功能）来引用，更好地展示。也可以贴上官方文档中的对应内容。
+	- DONE 在教学时可以通过块引用（Logseq特性功能）来引用，更好地展示。也可以贴上官方文档中的对应内容。
 	  logseq.order-list-type:: number
+	  :LOGBOOK:
+	  CLOCK: [2025-10-17 Fri 03:32:51]--[2025-10-17 Fri 03:32:51] =>  00:00:00
+	  :END:
 	- LATER 日志的应用案例（情绪管理、日程安排），日志模板的设置，模板的应用
 	- LATER 记忆卡片的使用、记忆卡片的分类
 	- LATER 白板的使用、演示场景
