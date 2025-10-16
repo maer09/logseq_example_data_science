@@ -19,12 +19,15 @@
 	  logseq.order-list-type:: number
 	- DONE 少了 markdown 语法教学
 	  logseq.order-list-type:: number
-	- LATER 少了界面操作（不知道怎么操作这个软件）
+	- DONE 少了界面操作（不知道怎么操作这个软件）
 	  logseq.order-list-type:: number
 	  status:: 进行中
-	- LATER 少了配图，只有文字说明并不能使人一下子就复现出来
+	- DONE 少了配图，只有文字说明并不能使人一下子就复现出来
 	  logseq.order-list-type:: number
-	- LATER 少了快捷键（效率提升和沉浸感的关键）
+	  :LOGBOOK:
+	  CLOCK: [2025-10-16 Thu 18:13:17]--[2025-10-16 Thu 18:13:19] =>  00:00:02
+	  :END:
+	- DONE 少了快捷键（效率提升和沉浸感的关键）
 	  logseq.order-list-type:: number
 	- LATER 少了实际的案例，比如读书笔记，技能学习，项目管理这种
 	  logseq.order-list-type:: number
