@@ -24,6 +24,13 @@
 		- 标签还可以分级：#一级标签/二级标签/三级标签
 		- ![image.png](../assets/image_1760605475696_0.png)
 - # 查询 - 动态的知识聚合
+  card-last-interval:: 4
+  card-repeats:: 1
+  card-ease-factor:: 2.36
+  card-next-schedule:: 2025-10-20T19:36:48.796Z
+  card-last-reviewed:: 2025-10-16T19:36:48.797Z
+  card-last-score:: 3
+  collapsed:: true
   #card #Logseq概念
 	- Logseq提供了强大的查询系统，可以通过类似代码的查询语句，按特定条件(如标签、时间范围、任务状态)动态查找和聚合内容。
 	- [[第6课：查询功能从基础到高级]]
