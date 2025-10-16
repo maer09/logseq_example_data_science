@@ -31,10 +31,10 @@
 	  logseq.order-list-type:: number
 	- LATER 少了实际的案例，比如读书笔记，技能学习，项目管理这种
 	  logseq.order-list-type:: number
-	- LATER 少了插件演示，有关插件的无法在公开图谱中操作互动，只能截图演示
+	- DONE 少了插件演示，有关插件的无法在公开图谱中操作互动，只能截图演示
 	  logseq.order-list-type:: number
 	- DONE 少了Logseq官方论坛、插件、教程案例
 	  logseq.order-list-type:: number
 	- 在教学时可以通过块引用（Logseq特性功能）来引用，更好地展示。也可以贴上官方文档中的对应内容。
 	  logseq.order-list-type:: number
-	-
+	- LATER 日志的应用，日志模板
