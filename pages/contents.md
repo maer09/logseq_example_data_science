@@ -1,4 +1,4 @@
 - [[前言]]
 - [[Logseq教程]]
-- AI
-	- [[Logseq输出格式AI提示词]]
+	- {{embed ((68f08729-4f8f-4eeb-b022-781bc9b932a8))}}
+- AI输出格式要求： [[Logseq输出格式AI提示词]]

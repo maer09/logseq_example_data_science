@@ -15,6 +15,7 @@
 		- ![image.png](../assets/storages/logseq-image-tiny/20251016/image_YH35.29o2.webp){:height 686, :width 432}
 	- ## [[Logseq双链笔记软件完全入门指南]]
 	  background-color:: green
+	  id:: 68f08729-4f8f-4eeb-b022-781bc9b932a8
 		- {{embed [[Logseq双链笔记软件完全入门指南]]}}
 - # 以上文章没有提及的地方
   #创作过程
