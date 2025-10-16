@@ -5,4 +5,4 @@
 - [[Chapter 2: Data patterns 数据模式]]
 - [[Chapter 3: Parameterized Queries 参数化查询]]
 - [[Chapter 4: More Queries 更多查询类型]]
-- [[Chapter 5: Predicates]]
+- [[Chapter 5: Predicates 谓词]]
