@@ -1,4 +1,5 @@
 原文:: [Chapter 4: More Queries](https://github.com/jonase/learndatalogtoday/blob/master/resources/chapters/chapter-4.md)
+title:: Chapter 4: More Queries 更多查询类型
 
 - # 更多查询类型
 	- 如前所述，一个 datom 是由四部分组成的元组 `[eid attr val tx]`。到目前为止，我们只询问了关于值和/或实体 ID 的问题。重要的是要记住，也可以询问关于属性和事务的问题。
