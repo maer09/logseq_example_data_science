@@ -1,5 +1,8 @@
 本项目地址:: https://github.com/maer09/logseq_example_data_science.github.io
 
+- # 初步认识Logseq：重新定义笔记方式
+	- Logseq是一款开源的本地优先知识管理平台，融合了双链笔记和知识图谱的理念。与传统线性笔记不同，它采用大纲格式和双向链接帮助您构建 interconnected 的知识网络。
+	- 核心特点是数据完全存储在用户本地设备，支持Markdown和Org-mode格式，让您完全掌控自己的知识资产。
 - # 前置准备
 	- [[下载安装Logseq]]（必选）
 	- [[Markdown语法]]（可选）
