@@ -1,4 +1,6 @@
-# 前置准备
+本项目地址:: https://github.com/maer09/logseq_example_data_science.github.io
+
+- # 前置准备
 	- [[下载安装Logseq]]（必选）
 	- [[Markdown语法]]（可选）
 - # 指南
