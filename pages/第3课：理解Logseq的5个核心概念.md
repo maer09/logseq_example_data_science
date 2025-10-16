@@ -10,7 +10,9 @@
 	- ## 块的反向链接展示
 		- 去配置中打开“显示块引用的所有行”
 		- ![image.png](../assets/storages/logseq-image-tiny/20251016/image_ETSB.3d5w.webp)
-		- 在
+		- 打开块引用，可以看到这个块被哪些块引用了
+		- ![image.png](../assets/storages/logseq-image-tiny/20251016/image_3RJ2.2ydz.webp)
+		- ![image.png](../assets/storages/logseq-image-tiny/20251016/image_8HEX.3rz7.webp)
 - # 标签 - 灵活的内容分类
 	- 使用`#标签名`语法可以为内容添加标签，实现跨页面的内容分类。标签本质上也是一种特殊的页面链接。
 	- ## 分级标签
