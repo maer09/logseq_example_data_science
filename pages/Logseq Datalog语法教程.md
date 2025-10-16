@@ -3,4 +3,4 @@
 - [[Chapter 0: Extensible Data Notation]]
 - [[Chapter 1: Basic Queries]]
 - [[Chapter 2: Data patterns]]
-- [[Chapter 3: Parameterized Queries]]
+- [[Chapter 3: Parameterized Queries 参数化查询]]
