@@ -8,3 +8,4 @@ related:: https://chat.deepseek.com/share/7p5b2zb0tza6fp06u8
 - [[第6课：查询功能从基础到高级]]
 - [[第7课：效率插件安装与使用]]
 - [[第8课：4个实用学习案例]]
+- [[第9课：记忆卡片Flash Cards用法]]
