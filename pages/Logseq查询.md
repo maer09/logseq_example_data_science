@@ -1,4 +1,4 @@
-原文::
+原文:: [Logseq查询](https://docs.logseq.com/#/page/queries)
 
 - # 简单查询
 	- 也称为简单查询
