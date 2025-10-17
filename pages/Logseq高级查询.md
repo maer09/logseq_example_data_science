@@ -196,14 +196,14 @@
 		- 8. 使用当前页面标记的 TODO 任务
 			- ```clojure
 			  #+BEGIN_QUERY
-			  {:title "All tasks tagged using current page"
-			  :query [:find (pull ?b [*])
-			  :in $ ?current-page
-			  :where
-			  [?p :block/name ?current-page]
-			  [?b :block/refs ?p]
-			  (task ?b #{"TODO"})]
-			  :inputs [:current-page]}
+			  {:title "本页待办"
+			   :query [:find (pull ?b [*])
+			           :in $ ?current-page
+			           :where
+			           [?p :block/name ?current-page]
+			           [?b :block/page ?p]  ; 关键修正：使用 :block/page 而非 :block/refs
+			           (task ?b #{"NOW" "LATER" "TODO" "DOING"})]
+			   :inputs [:current-page]}
 			  #+END_QUERY
 			  ```
 		- 9. 过去 2 周的活动任务
