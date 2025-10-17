@@ -1,14 +1,13 @@
 query-table:: false
-template:: 查询本页待办
 #+BEGIN_QUERY
-{:title "🚩待办"
+{:title "当前页面的所有待办"
 :query [:find (pull ?b [*])
- :where
- [?b :block/marker ?marker]
- [(contains? #{"TODO" "LATER" "NOW" "DOING"} ?marker)]
- [?b :block/page ?p]
- [?p :block/name ?current-page]
-]}
+:in $ ?current-page
+:where
+[?p :block/name ?current-page]
+[?b :block/refs ?p]
+(task ?b #{"NOW" "LATER" "TODO" "DOING"})]
+:inputs [:current-page]}
 #+END_QUERY
 
 - LATER 没办
