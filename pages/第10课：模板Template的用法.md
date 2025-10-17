@@ -49,7 +49,10 @@
 					- 2014-11-30T08:15:30-05:30
 					  示例来自 https://github.com/wanasit/chrono
 	- ## 模板包含父级设置
-		- `template-including-parent:: false` 是一个模板属性，用于指示是否包含所选块模板的顶级内容
+		- ```
+		  template-including-parent:: false
+		  ```
+		  是一个模板属性，用于指示是否包含所选块模板的顶级内容
 		- 示例：
 			- 我默认包含在 template-example-1 中
 			  template:: template-example-1
