@@ -1,1 +1,2 @@
-- [[templates]]
+-
+- 模板定义及查询所有模板：[[templates]]
