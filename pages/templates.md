@@ -1,6 +1,8 @@
 # 模板定义
 query-table:: false
-	- > 由于可以查询所有模板，所以
+	- #+BEGIN_TIP
+	  由于可以查询所有模板，所以模板可以随意定义在任何位置，不一定得放这里集中定义。
+	  #+END_TIP
 template:: 本页待办
 #+BEGIN_QUERY
 {:title ""本页待办""
