@@ -27,8 +27,6 @@
 			- ![template3_1621929392325_0.gif](../assets/template3_1621929392325_0_1760697573966_0.gif)
 	- ## 其他学习资源
 		- [[Cobblebot]] 贡献了这个精彩的[论坛教程](https://discuss.logseq.com/t/templates-how-to-create-edit-and-insert/200)
-		- [[OneStutteringMind]] 的这个很棒的视频也展示了如何使用模板（请注意此视频中的属性语法不再使用，请查看[[属性]]了解最新语法）
-			- {{youtube (https://www.youtube.com/watch?v=l4keRsRFnuc)}}
 	- ## [[动态变量]]支持
 		- **注意：** [[宏]]也支持动态变量
 		- **语法：** `<% 某内容 %>`
