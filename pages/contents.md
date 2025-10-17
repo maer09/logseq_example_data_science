@@ -2,4 +2,5 @@
 - [[Logseq教程]]
 	- {{embed ((68f08729-4f8f-4eeb-b022-781bc9b932a8))}}
 - [[路线图]]
+- [[templates]]
 - AI输出格式要求： [[Logseq输出格式AI提示词]]
