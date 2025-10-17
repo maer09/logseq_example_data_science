@@ -11,7 +11,24 @@ template:: 本页待办
  :inputs [:current-page]}
 #+END_QUERY
 
-- 查询所有含有
+- 查询所有模板块
   :LOGBOOK:
   CLOCK: [2025-10-17 Fri 17:46:15]
   :END:
+	- ```clojure
+	  #+BEGIN_QUERY
+	  {:title "所有含有template属性的块"
+	   :query [:find (pull ?b [*])
+	           :where
+	           [?b :block/properties ?prop]
+	           [(get ?prop :template)]]}
+	  #+END_QUERY
+	  ```
+	- #+BEGIN_QUERY
+	  {:title "查询所有模板块"
+	   :query [:find (pull ?b [*])
+	           :where
+	           [?b :block/properties ?prop]
+	           [(get ?prop :template)]]}
+	  #+END_QUERY
+	-
