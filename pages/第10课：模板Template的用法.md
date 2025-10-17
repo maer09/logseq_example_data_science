@@ -16,7 +16,7 @@
 					-
 				- discussion
 				- related notes of same project
-				  {{query((property project change-me-later))}}
+				  {{query (property project change-me-later)}}
 	- ## 创建模板的两种方法
 		- 1. 您可以右键单击块点并点击"制作模板"来为其命名：
 			- ![template.gif](../assets/template_1621928689810_0.gif)
