@@ -5,7 +5,7 @@ query-table:: false
          :in $ ?current-page
          :where
          [?p :block/name ?current-page]
-         [?b :block/page ?p]  ; 关键修正：使用 :block/page 而非 :block/refs
+         [?b :block/page ?p] 
          (task ?b #{"NOW" "LATER" "TODO" "DOING"})]
  :inputs [:current-page]}
 #+END_QUERY
