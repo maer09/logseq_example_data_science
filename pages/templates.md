@@ -1,5 +1,5 @@
-template:: 查询本页待办
 query-table:: false
+template:: 查询本页待办
 #+BEGIN_QUERY
 {:title "🚩待办"
 :query [:find (pull ?b [*])
@@ -8,10 +8,8 @@ query-table:: false
  [(contains? #{"TODO" "LATER" "NOW" "DOING"} ?marker)]
  [?b :block/page ?p]
  [?p :block/name ?current-page]
-:inputs [:current-page]
 ]}
 #+END_QUERY
-template:: 查询本页待办
-query-table:: false
 
 - LATER 没办
+-
