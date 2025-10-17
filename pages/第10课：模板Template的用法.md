@@ -19,9 +19,9 @@
 				  {{query (property project change-me-later)}}
 	- ## 创建模板的两种方法
 		- 1. 您可以右键单击块点并点击"制作模板"来为其命名：
-			-
+			- ![template_1621928689810_0.gif](../assets/template_1621928689810_0_1760696995412_0.gif)
 		- 2. 或者您可以直接添加 `template` 的[[属性]]及其名称：
-			- ![template2.gif](../assets/template2_1621928922947_0.gif)
+			- ![template2_1621928922947_0.gif](../assets/template2_1621928922947_0_1760697025096_0.gif)
 	- ## 使用模板
 		- 要使用模板，只需输入 `/Template` 命令并选择模板名称：
 			- ![template3.gif](../assets/template3_1621929392325_0.gif){:height 506, :width 773}
