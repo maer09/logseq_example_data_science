@@ -11,5 +11,4 @@ query-table:: false
 #+END_QUERY
 
 - LATER 没办
-- {{query (and (page :current-page) (or (todo TODO) (todo DOING) (todo NOW) (todo LATER)))}}
 -
