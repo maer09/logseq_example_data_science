@@ -12,4 +12,5 @@ template:: 查询本页待办
 #+END_QUERY
 
 - LATER 没办
+- {{query (or (todo TODO) (todo DOING) (todo NOW) (todo LATER))}}
 -
